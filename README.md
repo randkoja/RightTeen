@@ -2,11 +2,11 @@
 
 Plain-English legal rights for teenagers.
 
-Built at [Hackathon name] ([University / place], [year]) for [challenge name].
+Built at LegalTech Leeds 2026 to 'develop a solution that aims to improve access to legal expertise and justice for consumers and or businesses'.
 
 ## What is RightTeen?
 
-Many teenagers don't know their rights when it matters, for example when police stop them, at a part-time job or when a scam message arrives. RightTeen teaches those rights through short comic-style stories and quizzes, and points to real sources of help.
+Many teenagers don't know their rights when it matters, for example when police stop them, at a stop and searches or when a scam message arrives. RightTeen teaches those rights through short comic-style stories and quizzes, and points to real sources of help.
 
 It gives information, not legal advice. If someone is in danger, call 999.
 
@@ -35,7 +35,7 @@ HTML, CSS and JavaScript in a single file, built with help from ChatGPT, Claude 
 
 **In the prototype:** the stories, quizzes, progress tracking and links to support.
 
-**Planned, not built yet:** school dashboard, safeguarding alerts, partner handoff and content written by law firms.
+**Planned, not built yet:** school dashboard, safeguarding alerts, schools partners and content written by law firms.
 
 ## Design principles
 
@@ -45,8 +45,7 @@ HTML, CSS and JavaScript in a single file, built with help from ChatGPT, Claude 
 
 ## Team
 
-- [Name 1]
-- [Name 2]
-- [Name 3]
-- [Name 4]
-- [Name 5]
+- Kanchan Ghosh
+- Oliver Walker
+- Imene Lardjane
+- Rand Koja
